@@ -1,0 +1,6 @@
+
+![up_agenda](https://github.com/sepanta007/UP_AGENDA/assets/75938555/7301c281-a394-419c-a89f-64c72c60d915)
+
+_FR_ : Notre équipe est composée de quatre étudiants en deuxième année de licence d'informatique et applications à l' _Université Paris Cité_ (projet **L2T1**) ayant des compétences en développement web et en design. Nous avons créé l'**UP AGENDA** pour aider les étudiants à mieux gérer leur emploi du temps en gérant des tâches et des rendez-vous. Notre objectif est de fournir une plateforme conviviale et intuitive pour optimiser la productivité et la gestion du temps des utilisateurs. Pour nous contacter (question, avis, commentaire, etc.), vous pouvez envoyer un e-mail à projetl2t1@gmail.com.
+
+_EN_ : Our team is made up of four students in the second year of the Bachelor of Arts (BA) in Computer Science and Applications from the _University Paris Cité_ (**L2T1** project) with skills in web development and web design. We have created # **UP AGENDA** to help students better manage their schedules by managing tasks and appointments. Our goal is to provide a user-friendly and intuitive platform to optimize user productivity and time management.To contact us (question, opinion, comment, etc.), you can send an email at projetl2t1@gmail.com.
